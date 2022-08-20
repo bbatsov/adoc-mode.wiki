@@ -1,0 +1,11 @@
+= Indentation of list items
+
+
+== Syntax
+* Indentation of list items is admissible
+* the second line of a list item can have a hanging indent
+* Indentation of paragraphs that are **not** list items has semantic meaning. The content of indendent paragraphs is formatted verbatim
+
+== Possible implementations
+* regexp-based
+* SMIE
