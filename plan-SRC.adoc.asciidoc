@@ -1,0 +1,19 @@
+= Highlighting of source blocks
+
+== Supported syntax
+
+[source,asciidoc]
+----
+ [source,LANGUAGE]
+ ----
+ CODE
+ ----
+----
+
+== Possible implementation
+
+* https://github.com/polymode/polymode[`polymode`]
+** already tested, test showed problems with lazy hiliting, maybe those were implementation issues (TODO: further investigations)
+* https://github.com/purcell/mmm-mode[`mmm-mode`]
+** not tested yet
+* adapt `org-mode` source blocks to `adoc-mode`
