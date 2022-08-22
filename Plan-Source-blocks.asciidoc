@@ -14,6 +14,9 @@
 
 * https://github.com/polymode/polymode[`polymode`]
 ** already tested, test showed problems with lazy hiliting, maybe those were implementation issues (TODO: further investigations)
+** Polymode features source block evaluation
 * https://github.com/purcell/mmm-mode[`mmm-mode`]
 ** not tested yet
 * adapt `org-mode` source blocks to `adoc-mode`
+** source block evaluation could be adopted
+** header arguments could be placed in meat-comments
