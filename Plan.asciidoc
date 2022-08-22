@@ -1,4 +1,4 @@
 = Plan
 
-* link:Plan-indentation.asciidoc[Indentation (of list items)]
-* link:Plan-Source-blocks.asciidoc[Hiliting of source blocks]
+* link:Plan-indentation[Indentation (of list items)]
+* link:Plan-Source-blocks[Hiliting of source blocks]
