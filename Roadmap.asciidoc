@@ -1,0 +1,6 @@
+= Roadmap
+
+Here we have some high-level ideas about the future:
+
+* link:Plan-indentation[Indentation (of list items)]
+* link:Plan-Source-blocks[Highlighting of source blocks]

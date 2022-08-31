@@ -1,4 +1,0 @@
-= Plan
-
-* link:Plan-indentation[Indentation (of list items)]
-* link:Plan-Source-blocks[Hiliting of source blocks]
